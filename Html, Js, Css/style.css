@@ -1,0 +1,31 @@
+body{
+background-color: black;
+}
+
+@font-face {
+font-family: 'ArcadeFont';
+src: url('arcadeclassic-webfont.woff2') format('woff2'),
+url('ARCADE_N.woff') format('woff');
+font-weight: normal;
+font-style: normal;
+font-display: swap;
+}
+
+h1 {
+color: #ffff00;
+font-family: ArcadeFont;
+font-size: normal;
+}
+
+h2 {
+color: #ffff00;
+font-family: ArcadeFont;
+font-size: normal;
+}
+
+button {
+
+    color: #ffff00;
+    font-family: 'ArcadeFont';
+    background-color: black;
+}
